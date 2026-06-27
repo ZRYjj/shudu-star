@@ -141,7 +141,7 @@ body.theme-night .theme-switch button.is-active {
 .screen {
   display: none;
   min-height: 100vh;
-  padding: clamp(52px, 5vw, 86px) clamp(20px, 4vw, 132px) clamp(30px, 4vw, 62px);
+  padding: clamp(52px, 5vw, 86px) clamp(20px, 4vw, 132px) clamp(76px, 6vw, 104px);
 }
 
 .screen.is-active {
@@ -656,6 +656,40 @@ body.theme-night .secondary-action {
   color: var(--muted);
   font-size: 16px;
   white-space: nowrap;
+}
+
+.site-footer {
+  position: fixed;
+  left: 50%;
+  bottom: 14px;
+  z-index: 24;
+  transform: translateX(-50%);
+  padding: 8px 18px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 255, 248, 0.84);
+  box-shadow: var(--soft-shadow);
+  backdrop-filter: blur(12px);
+}
+
+.site-footer a {
+  color: var(--muted);
+  font-size: 13px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-footer a:hover {
+  color: var(--accent-deep);
+  text-decoration: underline;
+}
+
+body.theme-night .site-footer {
+  background: rgba(35, 26, 88, 0.78);
+}
+
+body.theme-night .site-footer a:hover {
+  color: #fff7c8;
 }
 
 .sub-header {
@@ -1439,7 +1473,7 @@ body.theme-night .modal {
 
 @media (max-width: 760px) {
   .screen {
-    padding: 76px 14px 28px;
+    padding: 76px 14px 86px;
   }
 
   .theme-switch {
@@ -1500,6 +1534,16 @@ body.theme-night .modal {
 
   .stats-strip strong {
     grid-column: 1 / -1;
+  }
+
+  .site-footer {
+    bottom: 10px;
+    max-width: calc(100vw - 28px);
+    padding: 7px 14px;
+  }
+
+  .site-footer a {
+    font-size: 12px;
   }
 
   .zodiac-filters {
